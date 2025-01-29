@@ -1,6 +1,6 @@
 Last Updated: 2024/01/25
 
-Thank you for using Fum , a terminal-based media player. We are committed to protecting your privacy and ensuring that your personal information is handled responsibly. This Privacy Policy explains how Fum interacts with Google APIs and handles user data. 
+Thank you for using Fum, a terminal-based media player. We are committed to protecting your privacy and ensuring that your personal information is handled responsibly. This Privacy Policy explains how Fum interacts with Google APIs and handles user data. 
 1. Information We Collect  
 
 Fum is designed to provide a seamless terminal-based media playback experience. Importantly, Fum does not collect, store, or share any personal data  from its users. The app operates locally on your device and does not transmit any information to external servers or third parties. 
