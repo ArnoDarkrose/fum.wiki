@@ -13,7 +13,7 @@ Example:
 ```
 
 The example above tell fum to **if pressed** esc or q (You can define many key as you want) to run the `quit()` action.
-See [#Actions](https://github.com/qxb3/fum/wiki/Configuring#actions). to see the actions available.
+See [#Actions](https://github.com/ArnoDarkrose/fum/wiki/Configuring#actions). to see the actions available.
 
 Below is the list of available keys you can use
 
@@ -36,3 +36,13 @@ Below is the list of available keys you can use
 - `esc`
 - `f1` - `f12`
 - `all available keyboard character` - (a - z, {[]{}\|;:'",<.>/? and space (" ").
+
+# Defaults
+- `q` - Quit
+- 'Esc` - Quit
+- `h` - previous
+- `l` - next
+- ` ` - play_pause
+- `u` - upvote (like)
+- `d` - downvote (dislike)
+- `c` - clear_vote (clear all ratings)
