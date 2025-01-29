@@ -369,6 +369,17 @@ The preferred way to debug widgets / areas is by using the `bg` property. You co
             { "type": "button", "text": "󰒭", "action": "next()" }
           ]
         },
+        {
+          "type": "container",
+          "height": 1,
+          "flex": "space-around",
+          "children": [
+            { "type": "button", "text": "🖒", "action": "upvote()" },
+            { "type": "button", "text": "🖒 🖓", "action": "clear_vote()" },
+            { "type": "button", "text": "🖓", "action": "downvote()" }
+          ]
+        },
+
         { "type": "empty", "size": 1 },
         { "type": "progress", "progress": "󰝤", "empty": "󰁱" },
         {
