@@ -381,7 +381,7 @@ The preferred way to debug widgets / areas is by using the `bg` property. You co
         },
 
         { "type": "empty", "size": 1 },
-        { "type": "progress", "progress": "󰝤", "empty": "󰁱" },
+        { "type": "progress", "progress":{"char" :"󰝤"} , "empty": {"char" :"󰁱"} },
         {
           "type": "container",
           "height": 1,
