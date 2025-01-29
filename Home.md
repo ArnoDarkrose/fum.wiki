@@ -1,1 +1,2 @@
-[[Configuring]]
+- [[Configuring]]
+- [[Privacy Policy]]
