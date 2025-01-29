@@ -30,5 +30,6 @@ We reserve the right to update this Privacy Policy at any time. If we make signi
 
 If you have any questions or concerns about this Privacy Policy or Fum's data practices, please contact us at: 
 
-Email: [[arnodarkrose@duck.com ](mailto:arnodarkrose@duck.com)]
+Email: [arnodarkrose@duck.com ](mailto:arnodarkrose@duck.com)
+
 Telegram: @ArnoDarkrose
