@@ -7,8 +7,8 @@ Fum is designed to provide a seamless terminal-based media playback experience. 
 
 However, when you use Fum to interact with Google APIs (e.g., liking or disliking a currently playing video), the following may occur: 
 
-    Google API Interactions : When you choose to "like" or "dislike" a video, Fum sends a request to Google's API to perform this action. This interaction is handled directly between your device and Google's servers.
-    No Additional Data Collection : Fum does not collect or store any information about your interactions with Google APIs. All actions (e.g., liking or disliking) are processed by Google, and Fum does not retain any logs or records of these actions.
+- Google API Interactions : When you choose to "like" or "dislike" a video, Fum sends a request to Google's API to perform this action. This interaction is handled directly between your device and Google's servers.
+- No Additional Data Collection : Fum does not collect or store any information about your interactions with Google APIs. All actions (e.g., liking or disliking) are processed by Google, and Fum does not retain any logs or records of these actions.
      
 
 2. How Your Data is Used  
